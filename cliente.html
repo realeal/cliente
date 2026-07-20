@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Neumorfismo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #e0e0e0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .container {
+            width: 1920px;
+            height: 1080px;
+            background-color: #e0e0e0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Foto estilo Neumorfismo */
+        .ellipse {
+            width: 250px;
+            height: 250px;
+            background-color: #e0e0e0;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 50px;
+            box-shadow: 20px 20px 60px #bebebe, -20px -20px 60px #ffffff;
+            overflow: hidden; /* Garante que a imagem não saia da borda arredondada */
+        }
+
+        .ellipse img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+        }
+
+        /* Botões Ícones (Topo) */
+        .buttons-group {
+            display: flex;
+            flex-direction: row;
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .btn-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: none;
+            background-color: #e0e0e0;
+            color: #555;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 8px 8px 16px #bebebe, -8px -8px 16px #ffffff;
+            transition: 0.3s;
+        }
+
+        /* Botões Retangulares (Vertical) */
+        .rect-buttons-group {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 350px;
+        }
+
+        .rect-btn {
+            height: 60px;
+            border-radius: 30px;
+            border: none;
+            background-color: #e0e0e0;
+            color: #555;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            padding-left: 25px;
+            gap: 15px;
+            box-shadow: 8px 8px 16px #bebebe, -8px -8px 16px #ffffff;
+            transition: 0.3s;
+        }
+
+        .btn-icon:hover, .rect-btn:hover {
+            box-shadow: inset 6px 6px 12px #bebebe, inset -6px -6px 12px #ffffff;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="ellipse">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiuTfLglA6LkYStQLwN82-pMhDNxUCua1nmg&s" alt="Foto de Perfil">
+        </div>
+
+        <div class="buttons-group">
+            <button class="btn-icon"><i class="fas fa-phone"></i></button>
+            <button class="btn-icon"><i class="fas fa-envelope"></i></button>
+            <button class="btn-icon"><i class="fab fa-whatsapp"></i></button>
+            <button class="btn-icon"><i class="fas fa-map-marker-alt"></i></button>
+        </div>
+
+        <div class="rect-buttons-group">
+            <button class="rect-btn"><i class="fab fa-google"></i> Avaliação do Google</button>
+            <button class="rect-btn"><i class="fas fa-wifi"></i> Conectar ao Wi-Fi</button>
+            <button class="rect-btn"><i class="fab fa-instagram"></i> Instagram</button>
+            <button class="rect-btn"><i class="fab fa-youtube"></i> Nosso Youtube</button>
+            <button class="rect-btn"><i class="fas fa-globe"></i> Site Clínica</button>
+            <button class="rect-btn"><i class="fas fa-info-circle"></i> Saiba Mais</button>
+        </div>
+    </div>
+
+</body>
+</html>
